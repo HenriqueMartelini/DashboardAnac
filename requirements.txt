@@ -1,0 +1,9 @@
+pandas
+numpy
+plotly
+dash
+dash-bootstrap-components
+requests
+python-dateutil
+scikit-learn
+pyarrow
